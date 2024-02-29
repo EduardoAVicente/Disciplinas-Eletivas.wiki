@@ -43,3 +43,5 @@ individuais.
 1. Poderemos ter diferentes versões do software adaptadas para diferentes escolas. Essas versões compartilham uma base comum de funcionalidades, como questionários, análise de resultados e relatórios, mas seriam personalizadas para atender às aulas eletivas específicas de cada escola.
 
 #### Desenvolvimento Baseado em Componentes
+
+1. Usando componentes reutilizáveis para funcionalidades comuns, como a interface de usuário para responder aos questionários, algoritmos de análise de resultados e geradores de relatórios. Esses componentes poderiam ser facilmente integrados em diferentes partes do sistema e até mesmo compartilhados com outros projetos relacionados.
