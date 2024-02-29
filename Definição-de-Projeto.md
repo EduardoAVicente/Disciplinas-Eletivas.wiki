@@ -34,3 +34,5 @@ individuais.
 [Inova Educação](https://inova.educacao.sp.gov.br/anos-finais-e-ensino-medio/eletivas/)
 
 [Periódicos Eletrônicos em Psicologia](http://pepsic.bvsalud.org/scielo.php?script=sci_arttext&pid=S1677-04712016000100006)
+
+[[StrengthsFinder 2.0](https://www.gallup.com/cliftonstrengths/pt/254042/strengthsfinder.aspx)](https://www.gallup.com/cliftonstrengths/pt/254042/strengthsfinder.aspx)
