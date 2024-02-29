@@ -38,7 +38,17 @@ individuais.
 
 1. Adaptação de componentes já existentes às necessidades específicas do projeto, como a personalização de um sistema de questionários para o teste de eletivas.
 
-#### 
+#### Integração de APIs
+
+1. Incorporação de APIs de serviços externos, como uma API de análise de personalidade, para agregar funcionalidades adicionais ao teste de eletivas.
+
+#### Desenvolvimento de Funcionalidades Específicas
+
+1. Criação de novos componentes ou funcionalidades para atender a requisitos específicos que não são atendidos por soluções existentes.
+
+#### Customização da Interface do Usuário
+
+1. Ajuste significativo da interface do usuário para garantir uma experiência alinhada aos objetivos e à identidade visual do teste de eletivas.
 
 ### Técnicas de reuso
 
