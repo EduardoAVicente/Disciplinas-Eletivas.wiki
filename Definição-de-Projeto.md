@@ -32,7 +32,7 @@ individuais.
 
 #### Uso de Frameworks e Bibliotecas
 
-1. Utilização de frameworks e bibliotecas de código aberto, como Django ou Ruby on Rails, para gerenciar a lógica de aplicação e comunicação com o banco de dados.
+Utilização de frameworks e bibliotecas de código aberto, como Django ou Ruby on Rails, para gerenciar a lógica de aplicação e comunicação com o banco de dados.
 
 #### Personalização de Componentes Existentes
 
