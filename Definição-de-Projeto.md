@@ -30,4 +30,5 @@ individuais.
 
 
 [Base Nacional Comum Curricular (BNCC) do Ensino Médio](http://basenacionalcomum.mec.gov.br/images/historico/BNCC_EnsinoMedio_embaixa_site_110518.pdf)
+
 [Inova Educação](https://inova.educacao.sp.gov.br/anos-finais-e-ensino-medio/eletivas/)
