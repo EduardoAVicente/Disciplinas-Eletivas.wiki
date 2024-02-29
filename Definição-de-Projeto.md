@@ -19,7 +19,7 @@ No âmbito da psicologia educacional, diversos softwares exploram personalidades
 preferências. O Sistema de Avaliação de [Tipos Psicológicos de Myers-Briggs (MBTI)](http://pepsic.bvsalud.org/scielo.php?script=sci_arttext&pid=S1677-04712016000100006)
 é amplamente utilizado para identificar preferências psicológicas individuais, o que
 poderia ser adaptado para sugerir áreas de interesse aos alunos. Além disso,
-ferramentas como o [StrengthsFinder]((https://www.gallup.com/cliftonstrengths/pt/254042/strengthsfinder.aspx)) e o [VIA Survey of Characters](https://www.viacharacter.org/about) fornecem dados
+ferramentas como o [StrengthsFinder](https://www.gallup.com/cliftonstrengths/pt/254042/strengthsfinder.aspx) e o [VIA Survey of Characters](https://www.viacharacter.org/about) fornecem dados
 sobre as competências e preferências dos estudantes, facilitando a seleção de
 disciplinas eletivas alinhadas às suas características. A integração dessas
 ferramentas de análise psicológica ao processo de seleção de disciplinas eletivas
