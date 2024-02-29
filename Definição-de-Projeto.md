@@ -6,7 +6,7 @@ novo ensino médio brasileiro e nos testes eletivos correlatos.
 
 ## 2. Justifique a escolha do projeto
 
-A implementação do novo ensino médio brasileiro representa uma significativa
+[A implementação do Novo Ensino Médio brasileiro](https://www.totvs.com/blog/instituicao-de-ensino/novo-ensino-medio/) representa uma significativa
 transformação na estrutura educacional nacional, introduzindo testes eletivos para
 personalizar o percurso curricular dos estudantes. Este projeto de engenharia de
 software visa otimizar a aplicação desses testes, visando garantir uma experiência
