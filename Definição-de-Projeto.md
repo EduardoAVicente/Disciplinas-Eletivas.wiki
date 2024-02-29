@@ -30,6 +30,16 @@ individuais.
 ### Níveis de reuso
 
 
+##### Uso de Frameworks e Bibliotecas
+
+1. Utilização de frameworks e bibliotecas de código aberto, como Django ou Ruby on Rails, para gerenciar a lógica de aplicação e comunicação com o banco de dados.
+
+#### Personalização de Componentes Existentes
+
+1. Adaptação de componentes já existentes às necessidades específicas do projeto, como a personalização de um sistema de questionários para o teste de eletivas.
+
+#### 
+
 ### Técnicas de reuso
 
 #### Padrões de Projeto e Padrões de Arquitetura
@@ -38,7 +48,7 @@ individuais.
 
 2. Aplicar também padrões arquiteturais como a arquitetura em camadas, onde teríamos camadas distintas para a interface do usuário, lógica de aplicação e acesso a dados. Isso permitiria que cada camada fosse modificada ou substituída independentemente das outras.
 
-#### Linhas de Produto de Software:
+#### Linhas de Produto de Software
 
 1. Poderemos ter diferentes versões do software adaptadas para diferentes escolas. Essas versões compartilham uma base comum de funcionalidades, como questionários, análise de resultados e relatórios, mas seriam personalizadas para atender às aulas eletivas específicas de cada escola.
 
@@ -49,3 +59,4 @@ individuais.
 #### Orientação a Serviço
 
 1. Poderemos disponibilizar funcionalidades do programa de teste como serviços independentes e interoperáveis. Por exemplo, poderíamos oferecer um serviço para realizar a análise de resultados dos testes de eletivas, que poderia ser acessado por diferentes clientes, como aplicativos móveis, sites ou sistemas de gerenciamento educacional. Isso promoveria a reutilização da lógica de negócios e a interoperabilidade entre sistemas diferentes.
+
