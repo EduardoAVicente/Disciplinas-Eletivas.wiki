@@ -36,37 +36,37 @@ Utilização de frameworks e bibliotecas de código aberto, como Django ou Ruby 
 
 #### Personalização de Componentes Existentes
 
-1. Adaptação de componentes já existentes às necessidades específicas do projeto, como a personalização de um sistema de questionários para o teste de eletivas.
+Adaptação de componentes já existentes às necessidades específicas do projeto, como a personalização de um sistema de questionários para o teste de eletivas.
 
 #### Integração de APIs
 
-1. Incorporação de APIs de serviços externos, como uma API de análise de personalidade, para agregar funcionalidades adicionais ao teste de eletivas.
+Incorporação de APIs de serviços externos, como uma API de análise de personalidade, para agregar funcionalidades adicionais ao teste de eletivas.
 
 #### Desenvolvimento de Funcionalidades Específicas
 
-1. Criação de novos componentes ou funcionalidades para atender a requisitos específicos que não são atendidos por soluções existentes.
+Criação de novos componentes ou funcionalidades para atender a requisitos específicos que não são atendidos por soluções existentes.
 
 #### Customização da Interface do Usuário
 
-1. Ajuste significativo da interface do usuário para garantir uma experiência alinhada aos objetivos e à identidade visual do teste de eletivas.
+Ajuste significativo da interface do usuário para garantir uma experiência alinhada aos objetivos e à identidade visual do teste de eletivas.
 
-### Técnicas de reuso
+### - Técnicas de reuso
 
 #### Padrões de Projeto e Padrões de Arquitetura
 
-1. Utilizaremos padrões de projeto como o MVC (Model-View-Controller) para separar a lógica de negócios da apresentação e da manipulação de dados. Isso facilitaria a manutenção e a extensibilidade do sistema.
+Utilizaremos padrões de projeto como o MVC (Model-View-Controller) para separar a lógica de negócios da apresentação e da manipulação de dados. Isso facilitaria a manutenção e a extensibilidade do sistema.
 
-2. Aplicar também padrões arquiteturais como a arquitetura em camadas, onde teríamos camadas distintas para a interface do usuário, lógica de aplicação e acesso a dados. Isso permitiria que cada camada fosse modificada ou substituída independentemente das outras.
+Aplicar também padrões arquiteturais como a arquitetura em camadas, onde teríamos camadas distintas para a interface do usuário, lógica de aplicação e acesso a dados. Isso permitiria que cada camada fosse modificada ou substituída independentemente das outras.
 
 #### Linhas de Produto de Software
 
-1. Poderemos ter diferentes versões do software adaptadas para diferentes escolas. Essas versões compartilham uma base comum de funcionalidades, como questionários, análise de resultados e relatórios, mas seriam personalizadas para atender às aulas eletivas específicas de cada escola.
+Poderemos ter diferentes versões do software adaptadas para diferentes escolas. Essas versões compartilham uma base comum de funcionalidades, como questionários, análise de resultados e relatórios, mas seriam personalizadas para atender às aulas eletivas específicas de cada escola.
 
 #### Desenvolvimento Baseado em Componentes
 
-1. Usando componentes reutilizáveis para funcionalidades comuns, como a interface de usuário para responder aos questionários, algoritmos de análise de resultados e geradores de relatórios. Esses componentes poderiam ser facilmente integrados em diferentes partes do sistema e até mesmo compartilhados com outros projetos relacionados.
+Usando componentes reutilizáveis para funcionalidades comuns, como a interface de usuário para responder aos questionários, algoritmos de análise de resultados e geradores de relatórios. Esses componentes poderiam ser facilmente integrados em diferentes partes do sistema e até mesmo compartilhados com outros projetos relacionados.
 
 #### Orientação a Serviço
 
-1. Poderemos disponibilizar funcionalidades do programa de teste como serviços independentes e interoperáveis. Por exemplo, poderíamos oferecer um serviço para realizar a análise de resultados dos testes de eletivas, que poderia ser acessado por diferentes clientes, como aplicativos móveis, sites ou sistemas de gerenciamento educacional. Isso promoveria a reutilização da lógica de negócios e a interoperabilidade entre sistemas diferentes.
+Poderemos disponibilizar funcionalidades do programa de teste como serviços independentes e interoperáveis. Por exemplo, poderíamos oferecer um serviço para realizar a análise de resultados dos testes de eletivas, que poderia ser acessado por diferentes clientes, como aplicativos móveis, sites ou sistemas de gerenciamento educacional. Isso promoveria a reutilização da lógica de negócios e a interoperabilidade entre sistemas diferentes.
 
