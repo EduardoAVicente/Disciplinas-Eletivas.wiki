@@ -45,3 +45,7 @@ individuais.
 #### Desenvolvimento Baseado em Componentes
 
 1. Usando componentes reutilizáveis para funcionalidades comuns, como a interface de usuário para responder aos questionários, algoritmos de análise de resultados e geradores de relatórios. Esses componentes poderiam ser facilmente integrados em diferentes partes do sistema e até mesmo compartilhados com outros projetos relacionados.
+
+#### Orientação a Serviço
+
+1. Poderemos disponibilizar funcionalidades do programa de teste como serviços independentes e interoperáveis. Por exemplo, poderíamos oferecer um serviço para realizar a análise de resultados dos testes de eletivas, que poderia ser acessado por diferentes clientes, como aplicativos móveis, sites ou sistemas de gerenciamento educacional. Isso promoveria a reutilização da lógica de negócios e a interoperabilidade entre sistemas diferentes.
