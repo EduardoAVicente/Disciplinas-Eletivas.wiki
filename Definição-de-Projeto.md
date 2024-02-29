@@ -25,3 +25,10 @@ disciplinas eletivas alinhadas às suas características. A integração dessas
 ferramentas de análise psicológica ao processo de seleção de disciplinas eletivas
 pode ajudar os alunos a fazer escolhas mais alinhadas às suas características
 individuais.
+
+## 5. Refêrencias
+
+
+[Base Nacional Comum Curricular (BNCC) do Ensino Médio](http://basenacionalcomum.mec.gov.br/images/historico/BNCC_EnsinoMedio_embaixa_site_110518.pdf)
+
+[Inova Educação](https://inova.educacao.sp.gov.br/anos-finais-e-ensino-medio/eletivas/)
