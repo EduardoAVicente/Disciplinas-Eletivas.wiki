@@ -27,7 +27,7 @@ pode ajudar os alunos a fazer escolhas mais alinhadas às suas características
 individuais.
 
 
-### Níveis de reuso
+### * Níveis de reuso
 
 
 #### Uso de Frameworks e Bibliotecas
