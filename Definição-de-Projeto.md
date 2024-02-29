@@ -27,19 +27,19 @@ pode ajudar os alunos a fazer escolhas mais alinhadas às suas características
 individuais.
 
 
-###Niveis de reuso
+### Níveis de reuso
 
 
-###Técnicas de reuso
+### Técnicas de reuso
 
-####Padrões de Projeto e Padrões de Arquitetura
+#### Padrões de Projeto e Padrões de Arquitetura
 
 1. Utilizaremos padrões de projeto como o MVC (Model-View-Controller) para separar a lógica de negócios da apresentação e da manipulação de dados. Isso facilitaria a manutenção e a extensibilidade do sistema.
 
 2. Aplicar também padrões arquiteturais como a arquitetura em camadas, onde teríamos camadas distintas para a interface do usuário, lógica de aplicação e acesso a dados. Isso permitiria que cada camada fosse modificada ou substituída independentemente das outras.
 
-####Linhas de Produto de Software:
+#### Linhas de Produto de Software:
 
 1. Poderemos ter diferentes versões do software adaptadas para diferentes escolas. Essas versões compartilham uma base comum de funcionalidades, como questionários, análise de resultados e relatórios, mas seriam personalizadas para atender às aulas eletivas específicas de cada escola.
 
-####
+#### Desenvolvimento Baseado em Componentes
