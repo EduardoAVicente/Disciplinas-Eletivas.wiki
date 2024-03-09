@@ -1,7 +1,6 @@
 # Disciplinas Eletivas
 
-![logo2](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/92233185/ed092061-36c9-42da-afe8-884d38419f66){width=300px}
-
+![logo2](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/92233185/ed092061-36c9-42da-afe8-884d38419f66)
 
 
 O objetivo do projeto de disciplinas eletivas é aprimorar o processo de seleção e aplicação de testes, visando personalizar o percurso curricular dos estudantes no âmbito do novo ensino médio brasileiro. Através da adoção de uma abordagem fundamentada em engenharia de software, busca-se assegurar uma experiência gratificante tanto para os alunos quanto para os professores, garantindo que as disciplinas eletivas recomendadas estejam em conformidade com as preferências individuais e características dos estudantes.
