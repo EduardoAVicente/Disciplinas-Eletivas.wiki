@@ -1,8 +1,8 @@
 # Disciplinas Eletivas
 
-CC7540 Grupo 3:
+Adicionar logo
 
-CC7532 Grupo I:
+Adicionar descrição do projeto
 
 [Eduardo Antunes Vicente RA: 22.121.010-7](https://github.com/EduardoAVicente)
 
