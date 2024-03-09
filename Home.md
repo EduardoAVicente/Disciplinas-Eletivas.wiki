@@ -1,6 +1,6 @@
 # Disciplinas Eletivas
 
-Adicionar logo
+![logo2](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/92233185/ed092061-36c9-42da-afe8-884d38419f66)
 
 Adicionar descrição do projeto
 
