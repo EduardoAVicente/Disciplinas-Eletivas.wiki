@@ -41,7 +41,11 @@ Instruções claras e objetivas
 **Acessibilidade:**
 
 Compatibilidade com leitores de tela
+
 Contraste de cores adequado
-Manutenabilidade:
+
+**Manutenabilidade:**
+
 Código do sistema modular e bem documentado
+
 Fácil de testar e corrigir bugs
