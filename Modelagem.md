@@ -25,6 +25,10 @@
 
 ![image](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/3dc091ea-8ae4-42b3-a525-d595781bf7ce)
 
+## Diagrama de Casos de Uso
+
+![image](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/02cedae2-5ef7-4cc0-adbe-5328f8f59820)
+
 ## Requisitos Não Funcionais
 **Segurança:**
 
