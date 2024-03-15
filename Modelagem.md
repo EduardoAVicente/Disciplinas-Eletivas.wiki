@@ -12,3 +12,36 @@
 ![image](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/10a00dc2-42bf-4cfc-8603-1f90d5c46d6a)
 
 ![image](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/3dc091ea-8ae4-42b3-a525-d595781bf7ce)
+
+## Requisitos Não Funcionais
+**Segurança:**
+
+Criptografia de senha em MD5
+
+Prevenção de ataques de força bruta
+
+Controle de acesso para administradores
+
+Validação de dados do formulário de disciplina
+
+Proteção contra acesso não autorizado aos resultados
+
+**Usabilidade:**
+
+Interface de login simples e intuitiva
+
+Interface de cadastro de disciplina simples e intuitiva
+
+Interface de teste simples e intuitiva
+
+Mensagens de erro claras e objetivas
+
+Instruções claras e objetivas
+
+**Acessibilidade:**
+
+Compatibilidade com leitores de tela
+Contraste de cores adequado
+Manutenabilidade:
+Código do sistema modular e bem documentado
+Fácil de testar e corrigir bugs
