@@ -21,7 +21,12 @@
 ![image](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/026291ea-af5e-44ee-b61d-de819706a6a7)
 
 
-## Especificações de caso de uso
+## Diagrama de Casos de Uso
+
+![image](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/02cedae2-5ef7-4cc0-adbe-5328f8f59820)
+
+
+## Especificações de casos de uso
 
 | Identificação       | UC1: Efetuar Login                                            |
 |---------------------|----------------------------------------------------------------|
@@ -56,11 +61,6 @@ Pós-condição | Após esta etapa o aluno irá ter acesso ao resultado do teste
 Fluxo principal | 1. O Aluno irá preencher o quiz seguindo as perguntas. <br> 2. O Aluno envia ao finalizar o teste.<br> 3. O Sistema calcula o resultado usando algoritmos de ramificação. <br> 5. O Sistema envia o resultado para o aluno.
 Fluxo de exceção | -  Caso o Aluno queira testar novamente:<br> 1. Ao receber o resultado o Aluno seleciona testar novamente. <br> 2. O sistema direciona para a página de teste.<br> 3. O aluno realiza o teste novamente
 
-
-
-## Diagrama de Casos de Uso
-
-![image](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/02cedae2-5ef7-4cc0-adbe-5328f8f59820)
 
 ## Requisitos Não Funcionais
 **Segurança:**
