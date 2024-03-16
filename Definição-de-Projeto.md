@@ -1,10 +1,12 @@
-## 1. Defina a área de domínio do seu projeto 
+## Definição de Projeto
+
+### 1. Defina a área de domínio do seu projeto 
 
 O projeto concentra-se na esfera da educação, mais precisamente no contexto do
 novo ensino médio brasileiro e nos testes eletivos correlatos.
 
 
-## 2. Justifique a escolha do projeto
+### 2. Justifique a escolha do projeto
 
 [A implementação do Novo Ensino Médio brasileiro](https://www.totvs.com/blog/instituicao-de-ensino/novo-ensino-medio/) representa uma significativa
 transformação na estrutura educacional nacional, introduzindo testes eletivos para
@@ -13,7 +15,7 @@ software visa otimizar a aplicação desses testes, visando garantir uma experi�
 satisfatória tanto para alunos quanto para professores.
 
 
-## 3. Pesquisa de reuso: apresenta o estudo de produtos de software, que já estão disponíveis no mercado e que poderiam ser usados como referência para o desenvolvimento do seu produto de software.
+### 3. Pesquisa de reuso: apresenta o estudo de produtos de software, que já estão disponíveis no mercado e que poderiam ser usados como referência para o desenvolvimento do seu produto de software.
 
 No âmbito da psicologia educacional, diversos softwares exploram personalidades e
 preferências. O Sistema de Avaliação de [Tipos Psicológicos de Myers-Briggs (MBTI)](http://pepsic.bvsalud.org/scielo.php?script=sci_arttext&pid=S1677-04712016000100006)
