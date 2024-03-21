@@ -20,6 +20,44 @@
 
 ![image](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/026291ea-af5e-44ee-b61d-de819706a6a7)
 
+## Detalhamento de Tarefa
+
+### UC2: Cadastrar Disciplinas Eletivas
+
+| Nome                      | Aprovar Disciplinas Eletivas   |
+|---------------------------|---------------------------------|
+| Dados de entrada:     | Recebe todas as disciplinas cadastradas |
+| Detalhamento:         | Os administradores aprovam as disciplinas que estejam nos conformes |
+| Dados de saída:       | Lista de disciplinas aprovadas |
+
+
+| Nome                        | Inserir Disciplinas Eletivas   |
+|-----------------------------|---------------------------------|
+| Dados de entrada:       | Lista de disciplinas aprovadas |
+| Detalhamento:           | O sistema recebe a lista, salva as disciplinas aprovadas no banco de dados e configura o algoritmo<br> de calcular resultado com as novas disciplinas |
+| Dados de saída:         |                                 |
+
+
+### UC3: Realizar Teste
+
+| Nome                      | Preencher quiz   |
+|---------------------------|------------------|
+| Dados de entrada:     |                  |
+| Detalhamento:         | O aluno efetua o quiz ao finalizar é gerado um formulário que é enviado para o sistema |
+| Dados de saída:       | Formulário com respostas do aluno |
+
+| Nome                      | Calcular resultados   |
+|---------------------------|-----------------------|
+| Dados de entrada:     | Formulário com as respostas do aluno |
+| Detalhamento:         | O sistema aplicará um algoritmo de árvore binária direcionando para as áreas com mais proximidade das respostas |
+| Dados de saída:       | Mensagem com áreas de afinidade do aluno |
+
+| Nome                      | Receber resultados   |
+|---------------------------|----------------------|
+| Dados de entrada:     | Mensagem com áreas de afinidade do aluno |
+| Detalhamento:         | O aluno recebe seu resultado e o sistema pergunta se gostaria de fazer o teste novamente, caso sim o aluno<br> é direcionado para o teste caso não o aluno finaliza |
+| Dados de saída:       |                        |
+
 
 ## Diagrama de Casos de Uso
 
@@ -28,7 +66,7 @@
 
 ## Especificações de casos de uso
 
-| Identificação       | UC1: Efetuar Login                                            |
+| Identificação       |  Efetuar Login                                            |
 |---------------------|----------------------------------------------------------------|
 | Função              | Este caso de uso descreve o processo de login e cadastro do Aluno |
 | Atores              | Aluno                                                          |
@@ -39,7 +77,7 @@
 | Fluxo de exceção    | - Caso as credenciais não existam:<br>&nbsp;&nbsp;&nbsp;1. O sistema irá direcionar o Aluno para a página onde ele deverá dar as informações cadastrais<br>&nbsp;&nbsp;&nbsp;2. O Aluno irá preencher o formulário de cadastro<br>&nbsp;&nbsp;&nbsp;3. O sistema irá cadastrar o Aluno |
 
 
-Identificação | UC2: Cadastrar disciplinas eletivas
+Identificação |  Cadastrar disciplinas eletivas
 -- | --
 Função | Este caso de uso descreve o processo de cadastro de uma disciplina eletiva
 Atores | Instituição de Ensino, administrador
@@ -51,7 +89,7 @@ Fluxo de exceção | -  Caso o formulário não esteja nos padrões: <br>1. Os a
 
 
 
-Identificação | UC3: Realizar teste
+Identificação |  Realizar teste
 -- | --
 Função | Este caso de uso descreve o processo do aluno fazer o teste de eletivas
 Atores | Aluno
