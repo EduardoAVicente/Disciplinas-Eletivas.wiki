@@ -22,7 +22,41 @@
 
 ## Detalhamento de Tarefa
 
-### UC2: Cadastrar Disciplinas Eletivas
+### Efetuar Login
+
+| Nome                      | Identificar-se   |
+|---------------------------|------------------|
+| Dados de entrada:     | Dados pessoais do aluno |
+| Detalhamento:         | O aluno irá inserir seus dados pessoais e enviar para o sistema |
+| Dados de saída:       | Dados de login do aluno |
+
+
+| Nome                      | Buscar Login do Aluno   |
+|---------------------------|-------------------------|
+| Dados de entrada:     | Dados de Login do Aluno |
+| Detalhamento:         | O sistema irá verificar se o Aluno está cadastrado no sistema |
+| Dados de saída:       | Se o aluno está cadastrado ou não |
+
+| Nome                    | Cadastrar Aluno                          |
+|-------------------------|------------------------------------------|
+| Dados de entrada:   | Dados pessoais do Aluno                 |
+| Detalhamento:       | Caso o aluno não possua cadastro no Sistema, o mesmo irá enviar a mensagem para inserção e esperar retorno |
+| Dados de saída:     | O cadastro do Aluno criado              |
+
+| Nome                    | Inserir Aluno                            |
+|-------------------------|------------------------------------------|
+| Dados de entrada:   | Mensagem para inserção                  |
+| Detalhamento:       | O Sistema irá realizar o cadastro dos dados pessoais no banco de dados |
+| Dados de saída:     | Mensagem de aluno inserido no Sistema   |
+
+| Nome                        | Aprovar Login do Aluno                   |
+|-----------------------------|------------------------------------------|
+| Dados de entrada:       | Dados pessoais do aluno                 |
+| Detalhamento:           | O sistema irá liberar o acesso para o aluno |
+| Dados de saída:         |                                          |
+
+
+### Cadastrar Disciplinas Eletivas
 
 | Nome                      | Aprovar Disciplinas Eletivas   |
 |---------------------------|---------------------------------|
@@ -38,7 +72,7 @@
 | Dados de saída:         |                                 |
 
 
-### UC3: Realizar Teste
+### Realizar Teste
 
 | Nome                      | Preencher quiz   |
 |---------------------------|------------------|
@@ -55,7 +89,7 @@
 | Nome                      | Receber resultados   |
 |---------------------------|----------------------|
 | Dados de entrada:     | Mensagem com áreas de afinidade do aluno |
-| Detalhamento:         | O aluno recebe seu resultado e o sistema pergunta se gostaria de fazer o teste novamente, caso sim o aluno<br> é direcionado para o teste caso não o aluno finaliza |
+| Detalhamento:         | O aluno recebe seu resultado e o sistema pergunta se gostaria de fazer o teste novamente,<br> caso sim o aluno é direcionado para o teste caso não o aluno finaliza |
 | Dados de saída:       |                        |
 
 
