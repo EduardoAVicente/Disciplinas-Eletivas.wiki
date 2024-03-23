@@ -72,3 +72,6 @@ Usando componentes reutilizáveis para funcionalidades comuns, como a interface 
 
 Poderemos disponibilizar funcionalidades do programa de teste como serviços independentes e interoperáveis. Por exemplo, poderíamos oferecer um serviço para realizar a análise de resultados dos testes de eletivas, que poderia ser acessado por diferentes clientes, como aplicativos móveis, sites ou sistemas de gerenciamento educacional. Isso promoveria a reutilização da lógica de negócios e a interoperabilidade entre sistemas diferentes.
 
+## Canvas
+
+![1](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/cc349776-b833-414b-a5a9-22b9627677a5)
