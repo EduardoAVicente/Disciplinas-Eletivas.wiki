@@ -108,8 +108,8 @@ Poderemos disponibilizar funcionalidades do programa de teste como serviços ind
 
 | ID | Funcionalidades                | Prioridade   |
 |----|--------------------------------|--------------|
-| H1 | Realizar teste                 | Alta         |
-| H2 | Cadastrar disciplinas eletivas | Alta         |
-| H3 | Efetuar Login                  | Muito Alta   |
-| H4 | Cadastrar aluno                | Alta         |
-| H5 | Calcular resultado             | Muito Alta   |
+| F1 | Realizar teste                 | Alta         |
+| F2 | Cadastrar disciplinas eletivas | Alta         |
+| F3 | Efetuar Login                  | Muito Alta   |
+| F4 | Cadastrar aluno                | Alta         |
+| F5 | Calcular resultado             | Muito Alta   |
