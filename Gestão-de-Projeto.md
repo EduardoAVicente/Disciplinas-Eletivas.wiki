@@ -91,19 +91,22 @@ Poderemos disponibilizar funcionalidades do programa de teste como serviços ind
 
 ### 3.2. Critérios de aceite:
 
+
 #### Para H1:
 
-- O aluno deve estar cadastrado no sistema, não estando, o sistema deve fazer o cadastro
+- O aluno pode entrar no sistema
+- O aluno pode visualizar seu último resultado
 
 #### Para H2:
 
-- As novas eletivas devem estar dentro do padrão definido pela instituição
-- As novas eletivas devem conter nome, área de estudo e eletivas parecidas caso houver.
+- A instituição pode entrar no sistema de cadastro de eletivas
+- A instituição pode cadastrar e validar as eletivas
 
 #### Para H3:
 
-- O aluno deve estar logado na plataforma
-
+- O aluno pode realizar o quiz de eletivas
+- O aluno recebe seu resultado no final
+- O aluno pode tentar novamente 
 
 ### 3.3. Backlog
 
