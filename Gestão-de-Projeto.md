@@ -75,3 +75,28 @@ Poderemos disponibilizar funcionalidades do programa de teste como serviços ind
 ## 2. Canvas
 
 ![1](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/cc349776-b833-414b-a5a9-22b9627677a5)
+
+
+## 3. Escopo
+
+### 3.1. Requisitos do usuário
+
+
+| ID | Descrição de Histórias                                  | Funcionalidades                      |
+|----|---------------------------------------------------------|--------------------------------------|
+| H1 | Como aluno eu posso logar para visualizar meus resultados | Efetuar Login                        |
+| H2 | Como Instituição eu posso inserir novas eletivas        | Cadastrar disciplinas eletivas       |
+| H3 | Como aluno eu posso realizar o quiz para eletivas e obter como resultado as áreas recomendadas | Realizar teste |
+
+### 3.2
+.
+
+### 3.3. Backlog
+
+| ID | Funcionalidades                | Prioridade   |
+|----|--------------------------------|--------------|
+| H1 | Realizar teste                 | Alta         |
+| H2 | Cadastrar disciplinas eletivas | Alta         |
+| H3 | Efetuar Login                  | Muito Alta   |
+| H4 | Cadastrar aluno                | Alta         |
+| H5 | Calcular resultado             | Muito Alta   |
