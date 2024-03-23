@@ -82,11 +82,12 @@ Poderemos disponibilizar funcionalidades do programa de teste como serviços ind
 ### 3.1. Requisitos do usuário
 
 
-| ID | Descrição de Histórias                                  | Funcionalidades                      |
-|----|---------------------------------------------------------|--------------------------------------|
-| H1 | Como aluno eu posso logar para visualizar meus resultados | Efetuar Login                        |
-| H2 | Como Instituição eu posso inserir novas eletivas        | Cadastrar disciplinas eletivas       |
-| H3 | Como aluno eu posso realizar o quiz para eletivas e obter como resultado as áreas recomendadas | Realizar teste |
+| ID | Descrição de Histórias                                         | Funcionalidades               |
+|----|----------------------------------------------------------------|-------------------------------|
+| H1 | Como aluno eu posso logar para visualizar meus resultados     | Efetuar Login (F1 e F4)      |
+| H2 | Como Instituição eu posso inserir novas eletivas              | Cadastrar disciplinas eletivas (F2) |
+| H3 | Como aluno eu posso realizar o quiz para eletivas e obter como resultado as áreas recomendadas | Realizar teste (F2 e F3) |
+
 
 ### 3.2. Critérios de aceite:
 
