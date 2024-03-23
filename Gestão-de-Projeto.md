@@ -94,8 +94,12 @@ Poderemos disponibilizar funcionalidades do programa de teste como serviços ind
 
 #### Para H1:
 
-- O aluno pode entrar no sistema
-- O aluno pode visualizar seu último resultado
+- O aluno coloca login e senha e pode entrar no sistema
+- O aluno logado pode visualizar seu último resultado
+- Caso o aluno não esteja cadastrado ele não poderá entrar no sistema
+- Caso o aluno não esteja cadastrado ele poderá fazer o cadastro
+- Caso o aluno não esteja logado não poderá visualizar teste
+- Caso o aluno não esteja logado não poderá realizar teste
 
 #### Para H2:
 
@@ -110,10 +114,11 @@ Poderemos disponibilizar funcionalidades do programa de teste como serviços ind
 
 ### 3.3. Backlog
 
-| ID | Funcionalidades                | Prioridade   |
-|----|--------------------------------|--------------|
-| F1 | Realizar teste                 | Alta         |
-| F2 | Cadastrar disciplinas eletivas | Alta         |
-| F3 | Efetuar Login                  | Muito Alta   |
-| F4 | Cadastrar aluno                | Alta         |
-| F5 | Calcular resultado             | Muito Alta   |
+| ID | Funcionalidades               | Prioridade |
+|----|-------------------------------|------------|
+| F1 | Efetuar Login                 | Muito Alta |
+| F2 | Calcular resultado            | Muito Alta |
+| F3 | Realizar teste                | Alta       |
+| F4 | Cadastrar aluno               | Alta       |
+| F5 | Cadastrar disciplinas eletivas | Alta      |
+
