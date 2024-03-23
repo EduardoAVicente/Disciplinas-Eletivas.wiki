@@ -88,8 +88,21 @@ Poderemos disponibilizar funcionalidades do programa de teste como serviços ind
 | H2 | Como Instituição eu posso inserir novas eletivas        | Cadastrar disciplinas eletivas       |
 | H3 | Como aluno eu posso realizar o quiz para eletivas e obter como resultado as áreas recomendadas | Realizar teste |
 
-### 3.2
-.
+### 3.2. Critérios de aceite:
+
+#### Para H1:
+
+- O aluno deve estar cadastrado no sistema, não estando, o sistema deve fazer o cadastro
+
+#### Para H2:
+
+- As novas eletivas devem estar dentro do padrão definido pela instituição
+- As novas eletivas devem conter nome, área de estudo e eletivas parecidas caso houver.
+
+#### Para H3:
+
+- O aluno deve estar logado na plataforma
+
 
 ### 3.3. Backlog
 
