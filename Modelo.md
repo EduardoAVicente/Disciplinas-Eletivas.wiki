@@ -115,7 +115,7 @@ Atores | Instituição de Ensino, administrador
 Prioridade | Média
 Pré-condição | O administrador deve estar logado no sistema
 Pós-condição | A disciplina eletiva será cadastrada
-Fluxo principal | 1. A instituição de ensino envia a disciplina eletiva aos administradores<br> 2. Os administradores verificam se o teste vocacional segue as normas e padrões <br>3. As disciplinas eletivas são aprovadas e adicionadas à base de dados
+Fluxo principal | 1. A instituição de ensino envia a disciplina eletiva aos administradores<br> 2. Os administradores verificam se o teste vocacional segue as normas e padrões <br>3. As disciplinas eletivas são aprovadas e o sistema adiciona à base de dados
 Fluxo de exceção | -  Caso o formulário não esteja nos padrões: <br>1. Os administradores irão retornar a disciplina eletiva para a instituição de ensino
 
 
