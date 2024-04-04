@@ -177,5 +177,11 @@ Fácil de testar e corrigir bugs
 ## Operações Candidatas
 
 ### To Be
+| **Processo To Be: Efetuar Login  **  |
+|----------------------|
+|Efetuar Login        |
+| Buscar Login do Aluno|
+| Aprovar Login do Aluno|
+| Inserir Aluno        |
 
 ### Casos de Uso
