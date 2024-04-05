@@ -181,7 +181,7 @@ Fácil de testar e corrigir bugs
 ### To Be
 | **Processo To Be: Efetuar Login**  |
 |----------------------|
-|- Efetuar Login <br> - Buscar Login do Aluno   <br> - Aprovar Login do Aluno <br> - Inserir Aluno|
+|- Buscar Login do Aluno   <br> - Aprovar Login do Aluno <br> - Inserir Aluno|
 
 | **Processo To Be: Cadastrar Disciplinas Eletivas**  |
 |----------------------|
