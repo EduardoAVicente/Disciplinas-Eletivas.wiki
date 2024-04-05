@@ -10,7 +10,7 @@
 
 ### [2.3. Escopo](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/2.3.-Escopo)
 
-## **[3. Modelo](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Modelo)**
+## **3. Modelo**
 
 ### [3.1. As Is](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.1-As-Is)
 
