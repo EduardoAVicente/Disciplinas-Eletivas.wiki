@@ -12,7 +12,7 @@
 
 ## **[3. Modelo](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Modelo)**
 
-### [3.1. As Is](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Modelo#as-is)
+### [3.1. As Is](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.1-As-Is)
 
 ### [3.2. To Be](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Modelo#to-be)
 
