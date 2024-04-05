@@ -8,7 +8,7 @@
 
 ### [2.2. Canvas](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/2.2.-Canvas)
 
-### [2.3. Escopo](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/1.3.-Escopo)
+### [2.3. Escopo](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/2.3.-Escopo)
 
 ## **[3. Modelo](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Modelo)**
 
