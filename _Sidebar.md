@@ -1,8 +1,8 @@
-**Documentos**
+**1. Documentos**
 
-[1. Plano de Gerenciamento de Configuração de Software](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.1.-Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
+[1.1. Plano de Gerenciamento de Configuração de Software](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.1.-Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 
-**Gestão de Projeto**
+**2. Gestão de Projeto**
 
 [2.1. Gestão de Projeto](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/1.1.-Gest%C3%A3o-de-Projeto)
 
