@@ -100,7 +100,9 @@
 
 **V2:**
 
-![e84050b5-0f73-49c7-8e00-04e6abf00540](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/9d0699a6-1ff7-4928-b377-ac388ec04b1c)## Especificações de casos de uso
+![e84050b5-0f73-49c7-8e00-04e6abf00540](https://github.com/EduardoAVicente/Disciplinas-Eletivas/assets/97367813/9d0699a6-1ff7-4928-b377-ac388ec04b1c)
+
+## Especificações de casos de uso
 
 | Identificação       |  Efetuar Login                                            |
 |---------------------|----------------------------------------------------------------|
