@@ -1,4 +1,4 @@
-**[1. Documentos](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Documentos)**
+**[1. Documentos]**
 
 [1.1. Plano de Gerenciamento de Configuração de Software](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.1.-Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 
