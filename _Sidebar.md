@@ -4,7 +4,7 @@
 
 [1.2. Canvas](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Gest%C3%A3o-de-Projeto#2-canvas)
 
-[1.3. Escopo](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Escopo)
+[1.3. Escopo](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/1.3-Escopo)
 
 **[2. Modelo](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Modelo)**
 
