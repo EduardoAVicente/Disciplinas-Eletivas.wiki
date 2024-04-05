@@ -6,7 +6,7 @@
 
 ### [2.1. Gestão de Projeto](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/2.1.-Defini%C3%A7%C3%A3o-de-Projeto)
 
-### [2.2. Canvas](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/1.2.-Canvas)
+### [2.2. Canvas](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/2.2.-Canvas)
 
 ### [2.3. Escopo](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/1.3.-Escopo)
 
