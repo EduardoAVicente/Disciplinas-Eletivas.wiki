@@ -18,7 +18,7 @@
 
 ### [3.3. Detalhamento de Tarefa](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.3.-Detalhamento-das-Tarefas)
 
-### [3.4. Diagrama de Casos de Uso](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.4.-Casos-de-Uso)
+### [3.4. Diagrama de Casos de Uso](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.4.-Diagrama-de-Casos-de-Uso)
 
 ### [3.5. Especificações de caso de uso](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.5.-Especifica%C3%A7%C3%B5es-de-casos-de-uso)
 
