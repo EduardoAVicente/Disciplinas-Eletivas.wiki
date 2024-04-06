@@ -20,7 +20,7 @@
 
 ### [3.4. Diagrama de Casos de Uso](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.4.-Diagrama-de-Casos-de-Uso)
 
-### [3.5. Especificações de caso de uso](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.5.-Especifica%C3%A7%C3%B5es-de-casos-de-uso)
+### [3.5. Especificações de casos de uso](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.5.-Especifica%C3%A7%C3%B5es-de-casos-de-uso)
 
 ### [3.6. Requisitos Não Funcionais](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.6.-Requisitos-N%C3%A3o-Funcionais)
 
