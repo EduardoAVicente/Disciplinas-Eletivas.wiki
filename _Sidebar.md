@@ -1,6 +1,6 @@
 ## **1. Documentos**
 
-### [1.1. Plano de Gerenciamento](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/1.1.-Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
+### [1.1. Plano de Gerenciamento](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/1.1.-Plano-de-Gerenciamento)
 
 ## **2. Gestão de Projeto**
 
