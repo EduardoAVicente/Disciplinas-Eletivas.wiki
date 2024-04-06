@@ -10,6 +10,8 @@
 
 ### [2.3. Escopo](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/2.3.-Escopo)
 
+### [2.4. Estimativa do projeto](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/2.4-Estimativas-do-projeto)
+
 ## **3. Modelo**
 
 ### [3.1. As Is](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.1-As-Is)
