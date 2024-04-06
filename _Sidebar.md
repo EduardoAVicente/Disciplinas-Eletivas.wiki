@@ -24,6 +24,6 @@
 
 ### [3.6. Requisitos Não Funcionais](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Requisitos-N%C3%A3o-Funcionais)
 
-### [3.7. Operações Candidatas](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Modelo#opera%C3%A7%C3%B5es-candidatas)
+### [3.7. Operações Candidatas](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.7.-Opera%C3%A7%C3%B5es-Candidatas)
 
 
