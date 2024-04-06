@@ -14,7 +14,7 @@
 
 ### [3.1. As Is](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.1-As-Is)
 
-### [3.2. To Be](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Modelo#to-be)
+### [3.2. To Be](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.2.-To-be)
 
 ### [3.3. Detalhamento de Tarefa](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Modelo#detalhamento-de-tarefa)
 
