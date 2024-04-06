@@ -16,7 +16,7 @@
 
 ### [3.2. To Be](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.2.-To-be)
 
-### [3.3. Detalhamento de Tarefa](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Modelo#detalhamento-de-tarefa)
+### [3.3. Detalhamento de Tarefa](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.3.-Detalhamento-das-Tarefas)
 
 ### [3.4. Diagrama de Casos de Uso](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/Modelo#diagrama-de-casos-de-uso)
 
