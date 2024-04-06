@@ -1,5 +1,4 @@
 
-## Requisitos Não Funcionais
 **Segurança:**
 
 Criptografia de senha em MD5
