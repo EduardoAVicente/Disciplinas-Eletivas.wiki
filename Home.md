@@ -30,6 +30,8 @@ Grupo:
 
 ### [2.5. Avaliação de Riscos](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/2.5.-Avalia%C3%A7%C3%A3o-de-Riscos)
 
+### [2.6. Cronograma](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/2.6.-Cronograma)
+
 ## **3. Modelo**
 
 ### [3.1. As Is](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.1-As-Is)
