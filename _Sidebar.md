@@ -34,4 +34,4 @@
 
 ### [3.8. Design](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.8-Design)
 
-## [3.9. Gerenciamento](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.9.-Gerenciamento)
+### [3.9. Gerenciamento](https://github.com/EduardoAVicente/Disciplinas-Eletivas/wiki/3.9.-Gerenciamento)
